@@ -1,5 +1,5 @@
 /*
-Copyright © 2022 Grantley Cullar grantcullar@gmail.com
+Copyright © 2022 Grantley Cullar
 */
 package main
 
